@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "afktimer",
+  "version": "${version}",
+  "name": "AFK Timer",
+  "description": "Server-side AFK timer for Fabric: marks players AFK after inactivity and shows AFK duration.",
+  "authors": [
+    "ChatGPT"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.afktimer.AfkTimerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
